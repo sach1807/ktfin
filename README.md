@@ -1,0 +1,1 @@
+KrishiTrade prototype initialized.
